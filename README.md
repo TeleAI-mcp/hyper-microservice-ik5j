@@ -1,2 +1,3 @@
-# hyper-microservice-ik5j
-Automated issue comment bot repository
+# Hyper Microservice Ik5J
+
+Automated issue comment bot repository.
